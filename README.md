@@ -7,10 +7,10 @@ alt="Project cover" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Microcontroller-ESP32--S3-blue">
-  <img src="https://img.shields.io/badge/Sensor-BME280-green">
-  <img src="https://img.shields.io/badge/Display-1.5%22%20SPI%20LCD-orange">
-  <img src="https://img.shields.io/badge/Enclosure-3D%20Printed-lightgrey">
+  <a href="https://hub.trioe.dev"><img src="https://img.shields.io/badge/Microcontroller-ESP32--S3-blue"></a>
+  <a href="https://www.adafruit.com/product/2652"><img src="https://img.shields.io/badge/Sensor-BME280-green"></a>
+  <a href="https://shopee.ph/Small-128x128-SH1107-1.5-Inch-OLED-LCD-Screen-Display-Module-7-Pin-Monochrome-SPI-i.129873129.48415947837"><img src="https://img.shields.io/badge/Display-1.5%22%20SPI%20LCD-orange"></a>
+  <a href="hardware/"><img src="https://img.shields.io/badge/Enclosure-3D%20Printed-lightgrey"></a>
 </p>
 
 ---
@@ -24,12 +24,7 @@ alt="Project cover" width="100%">
 - **Fully 3D-Printed Enclosure:** Base, wall display, sensor holder, and sliding lock are all printable.
 - **Expandable Platform:** A starting point for future IoT and embedded-system projects.
 
-## Demo
-
-![demo](assets/demo.gif)
-
 ---
-
 ## Getting Started
 
 ### 1. Gather Parts
@@ -131,8 +126,6 @@ Install these from **Sketch → Include Library → Manage Libraries**:
    const char* API_KEY       = "YOUR_TRIOE_API_KEY";
    ```
 3. In the main sketch, update `TELEMETRY_URL` and `STATE_URL` with **your own device ID** from the TRIOE Hub.
-
-> `secrets.h` is listed in `.gitignore`, so your password and key are never uploaded to GitHub.
 
 **Flash the firmware**
 
